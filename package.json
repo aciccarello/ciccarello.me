@@ -37,7 +37,6 @@
   "homepage": "https://www.ciccarello.me",
   "type": "module",
   "dependencies": {
-    "@sveltia/cms": "^0.201.1",
     "7.css": "^0.21.1",
     "leaflet": "^1.9.4",
     "webmention.js": "^0.5.6"

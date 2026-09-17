@@ -38,9 +38,7 @@
 		{% endif %}
 		{%- endfor -%}
 
-		{%- if eleventyExcludeFromCollectionsReason != "deleted" -%}
-            {{ content }}
-		{%- endif -%}
+        {{ content }}
         </main>
 
         {%- include "footer.html" -%}
