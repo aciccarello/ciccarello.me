@@ -52,7 +52,7 @@
     "html-minifier-terser": "^7.2.0",
     "jest": "^30.4.2",
     "lint-staged": "^17.3.0",
-    "markdown-it-anchor": "^9.2.1",
+    "markdown-it-anchor": "^10.0.0",
     "markdown-it-attrs": "^5.0.1",
     "markdown-it-cooklang": "^0.4.0",
     "markdown-it-html5-media": "^0.8.0",
