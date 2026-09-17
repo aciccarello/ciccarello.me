@@ -51,7 +51,7 @@ export default {
 				// TODO: handle Reactji better https://indieweb.org/reacji
 				// ! Logic would be wrong if reply and like are different URLs
 				if (reply) {
-					actionDescription = 'Replying to';
+					actionDescription = 'Replied to';
 					className += ' u-in-reply-to';
 				}
 				// Not using else if because RSVP should also use in-reply-to
