@@ -8,7 +8,9 @@ back_button: "/posts"
 		Travel
 	</h1>
 	<p>
-		A collection of memorable trips I've taken
+		A collection of memorable trips I've taken.
+		Primarily focused on trips with multiple or new locations.
+		Dates and locations are sometimes approximate.
 	</p>
 	<p>
 		Also check out the <a href="/posts/tags/travel">travel tag</a> for more posts.
@@ -20,5 +22,9 @@ back_button: "/posts"
 			</li>
 		{%- endfor -%}
 	</ol>
+
+	<h2>All Locations</h2>
+	{% assign locations = collections.locations %}
+	{% include "map" %}
 
 </div>

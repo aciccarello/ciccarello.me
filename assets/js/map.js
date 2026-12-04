@@ -47,14 +47,19 @@ import {
 	*/
 
 	const waypoints = globalThis.ciccarelloMapPoints;
-	const markers = waypoints.map(({ location, icon, ...attributes }) =>
+	const markers = waypoints.map(({ location, icon, link, ...attributes }) =>
 		new Marker(location, {
 			riseOnHover: true,
 			// icon: getOrSetIcon(icon),
 			...attributes,
 		})
 			.addTo(map)
-			.bindTooltip(attributes.title),
+			.bindTooltip(attributes.title)
+			.on('click', () => {
+				if (link) {
+					window.location.href = link;
+				}
+			}),
 	);
 	// Show a line between dated elements
 	const line = new Polyline(

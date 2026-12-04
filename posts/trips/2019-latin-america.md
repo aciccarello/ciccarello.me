@@ -27,6 +27,12 @@ locations:
     title: 'Puebla, Mexico'
     date: 2019-02-07
     type: arrival
+  - lat: 21.090557
+    long: -86.770207
+    title: 'Cancun, Mexico'
+    date: 2019-04-01
+    type: lodging
+    icon: bed
   - lat: 20.735438
     long: -99.9472062
     title: 'Bernal, Mexico'
@@ -177,4 +183,4 @@ locations:
     icon: airport
 ---
 
-Anniversary trip to the Amalfi coast followed by exploring the country with family.
+Six months of traveling around Latin America while working remotely. Includes time in Mexico, Peru, Guatemala, and Costa Rica.

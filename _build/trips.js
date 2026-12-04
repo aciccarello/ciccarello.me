@@ -49,16 +49,34 @@ export default function (eleventyConfig) {
 				return trip;
 			});
 	});
+	eleventyConfig.addCollection('locations', (collectionApi) => {
+		return collectionApi
+			.getAll()
+			.flatMap((page) =>
+				// Travel page sets its locations from this collection
+				page.url !== '/travel/' && Array.isArray(page.data.locations)
+					? page.data.locations.map((loc) => ({
+							...loc,
+							page: page,
+							trip: page.data.trip,
+						}))
+					: [],
+			)
+			.toSorted((a, b) => a.date - b.date);
+	});
 	eleventyConfig.addFilter('jsonifyLocations', (locationData) =>
 		// Used by map include for the client side map rendering
 		JSON.stringify(
-			locationData.map(({ lat, long, title, icon, zoom, date }) => ({
-				location: [lat, long],
-				title,
-				icon,
-				zoom,
-				date,
-			})),
+			locationData.map(
+				({ lat, long, title, icon, zoom, date, page, trip }) => ({
+					location: [lat, long],
+					title: title ?? page?.data?.title ?? trip?.data?.title,
+					icon,
+					zoom,
+					date,
+					link: page?.url ?? trip?.url,
+				}),
+			),
 		),
 	);
 }
