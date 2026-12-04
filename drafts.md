@@ -57,6 +57,7 @@ In addition to post ideas, I also have lots of website ideas in my [GitHub issue
 - [Meatballs](./meatballs/)
 - [Butterscotch Brownies](./butterscotch-brownies) - Hoesterey family recipe
 - [Pite with Spinach](./pite/) - Recipe from Kosovo
+- [Mom's Chocolate Chip Cookies](/drafts/chocolate-chip-cookies/)
 
 We have more recipes saved here that I may want to write down.
 
