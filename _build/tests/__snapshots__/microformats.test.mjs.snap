@@ -19,7 +19,78 @@ exports[`microformats should be parsable on the resume 1`] = `
         "location": {
           "children": [
             {
-              "org": "ICD",
+              "org": "Tradeweb (ICD)",
+              "type": "card",
+              "url": "https://icdportal.com/",
+            },
+            "Remote",
+          ],
+        },
+        "name": "Director, Software Engineering",
+        "skill": [
+          "AWS EventBridge",
+          "RDS Aurora",
+          "Python",
+          "Pulumi",
+          "Infrastructure as Code",
+          "Java",
+          "Git",
+          "Agile",
+          "Scrum",
+          "Microservices",
+          "REST",
+          "Spring",
+          "PostgreSQL",
+          "Oracle SQL",
+          "Automated Testing",
+          "Playwright",
+          "Claude Code",
+          "Copilot",
+          "Groovy",
+          "Node.js",
+          "React",
+          "TypeScript",
+          "Jest",
+        ],
+        "start": "2026-04",
+        "summary": "(Promotion) Full-stack development of ICD Portal investment platform.
+
+						
+							
+								
+									Owned delivery of new financial product trading on ICD platform.
+								
+							
+								
+									Led cross-team working groups to improve software delivery coordination and minimize delays across 5 teams.
+								
+							
+								
+									Represented a team of 5 engineers in executive meetings alongside my manager.
+								
+							
+								
+									Migrated CI/CD pipelines of Docker images to GitHub Actions Workflows, AWS ECR, and ArgoCD.
+								
+							
+								
+									Pioneered integration of AI tools into company development workflow to improve productivity and code quality.
+								
+							
+							
+								
+									Improved automated testing coverage and spearheaded use of new testing frameworks.
+								
+							
+								
+									Set up new Grafana dashboards and alerting for production monitoring.",
+        "type": "event",
+      },
+      {
+        "location": {
+          "children": [
+            {
+              "org": "Tradeweb (ICD)",
               "type": "card",
               "url": "https://icdportal.com/",
             },
@@ -53,16 +124,17 @@ exports[`microformats should be parsable on the resume 1`] = `
 						
 							
 								
-									Led technical design and development of new financial product architecture.
+									Led technical design and development of new financial product architecture integrating with 3 external systems.
 								
 							
 								
-									Helped team revamp Agile processes and consulted on setup of Jira project management.
+									Helped the team revamp Agile processes and consulted on setup of Jira project management.
 								
 							
 								
 									Led migration of existing codebase to TypeScript.
 								
+							
 							
 								
 									Created web app to view automation testing result logs.",
@@ -101,6 +173,7 @@ exports[`microformats should be parsable on the resume 1`] = `
           "Nest.js",
           "Team Leadership",
           "Coaching",
+          "A/B Testing",
           "CI/CD",
           "Jenkins",
           "Atlassian",
@@ -115,20 +188,20 @@ exports[`microformats should be parsable on the resume 1`] = `
 								
 							
 								
-									Implemented main page redesign with team and developed interactive React components for service cross-selling in major online accounting application
+									Implemented a main page redesign with the team and developed interactive React components for service cross-selling in a major online accounting application.
 								
 							
 								
-									Worked on and with AWS Lambda, DynamoDB, and Elastic Beanstalk back-ends using Express.js and Java Spring.
+									Built back-end services with AWS Lambda, DynamoDB, and Elastic Beanstalk using Express.js and Java Spring.
 								
 							
 								
-									Lead test automation implementation and 6-month junior developer coaching program.
+									Led test automation implementation and 6-month junior developer coaching program.
 								
 							
 							
 								
-									Helped deliver a business management platform using Dojo 2 and a Nest.js backend",
+									Helped deliver a business management platform using Dojo 2 and a Nest.js backend.",
         "type": "event",
       },
       {
@@ -153,6 +226,7 @@ exports[`microformats should be parsable on the resume 1`] = `
           "Extreme Programming",
           "Agile",
           "Rally",
+          "Maven",
         ],
         "start": "2018-05",
         "summary": "Contract position with central customer data API team.
@@ -160,16 +234,16 @@ exports[`microformats should be parsable on the resume 1`] = `
 						
 							
 								
-									Developed Java REST API microservices using Spring Boot in XP/TDD environment
+									Developed Java REST API microservices using Spring Boot in an XP/TDD environment.
 								
 							
 								
-									Helped inform API and architectural designs for development team
+									Helped inform API and architectural designs for the development team.
 								
 							
 							
 								
-									Started regular team discussion on how to improve team processes and designs",
+									Started regular team discussions on how to improve team processes and designs.",
         "type": "event",
       },
       {
@@ -201,11 +275,11 @@ exports[`microformats should be parsable on the resume 1`] = `
 						
 							
 								
-									Designed and lead new AngularJS/ag-grid web application deployment/testing
+									Designed and led new AngularJS/ag-grid web application deployment/testing.
 								
 							
 								
-									Developed Java Spring and Oracle SQL database backend
+									Developed Java Spring and Oracle SQL database backend.
 								
 							
 							
@@ -235,25 +309,25 @@ exports[`microformats should be parsable on the resume 1`] = `
           "SketchUp",
         ],
         "start": "2011-05",
-        "summary": "Range of technical work for Kitchen & Bath design firm. CAD Drafting in-person and web administration later as freelance.
+        "summary": "Range of technical work for a kitchen and bath design firm. CAD drafting in person and web administration later as a freelancer.
 
 						
 							
 								
-									Completed website revamp and performed G-Suite administration and SEO optimization
+									Completed a website revamp and performed G-Suite administration and SEO optimization.
 								
 							
 							
 								
-									Produced 2D & 3D drawings in AutoCAD and SketchUp
+									Produced 2D & 3D drawings in AutoCAD and SketchUp.
 								
 							
 								
-									Transferred email system to Google Apps
+									Transferred the email system to Google Apps.
 								
 							
 								
-									Provided website and technical support on a contract basis",
+									Provided website and technical support on a contract basis.",
         "type": "event",
       },
       {
@@ -281,7 +355,7 @@ exports[`microformats should be parsable on the resume 1`] = `
 						
 							
 								
-									Automated manual data entry into SAP using VBScript, speeding up migration",
+									Automated manual data entry into SAP using VBScript, speeding up migration.",
         "type": "event",
       },
     ],
@@ -292,22 +366,21 @@ exports[`microformats should be parsable on the resume 1`] = `
     "url": "https://www.ciccarello.me/",
   },
   "skill": [
-    "JavaScript",
-    "TypeScript",
-    "Angular",
-    "React",
+    "Agile",
+    "Infrastructure as Code",
     "Java",
-    "HTML5",
-    "CSS",
-    "Node.js",
+    "Spring",
     "AWS",
-    "Maven",
-    "Git",
+    "TypeScript",
+    "React",
+    "Software Architecture",
     "Automated Testing",
+    "Git",
   ],
-  "summary": "Software Engineer experienced in modern JavaScript front-end frameworks and back-end REST APIs.
+  "summary": "Lead Software Engineer with 10+ years of experience building modern full-stack development architectures in cloud and on-premises environments.
+		Proven track record leading cross-functional teams, owning architectural decisions, and mentoring junior developers.
 		Knowledgeable in development best practices, automated testing, and agile methodologies.
-		Seeking a remote front end or full stack engineer position building high-quality websites regardless of technology.",
+		Seeking a remote full-stack engineering role where I can help build a culture of delivering high-quality web applications across technologies.",
   "type": "resume",
 }
 `;
@@ -341,7 +414,7 @@ pilots decided it was necessary to divert the flight to Senegal, several
 countries up the west coast of Africa. We would find out later that some
 unexpected bad weather had caused a crack in the windshield of the airplane
 and the Dakar airport was better prepared to make the repairs.</p>
-<figure><img src="https://www.ciccarello.me/assets/img/senegal-leaving-airport.jpg" alt="Crowd of people in a parking lot with lots of luggage with a white bus" class="post-img--float"><figcaption>Waiting outside the airport for a bus to the&nbsp;hotel</figcaption></figure>
+<figure><img src="https://www.ciccarello.me/assets/img/senegal-leaving-airport.jpg" alt="Crowd of people in a parking lot with lots of luggage with a white bus" class="post-img--float" loading="lazy" decoding="async"><figcaption>Waiting outside the airport for a bus to the&nbsp;hotel</figcaption></figure>
 <p>We followed the mass of other displaced travelers out of the airport to where
 bus after bus came to shuttle people and their luggage to our hotel. But this
 long wait provided us with an opportunity to connect with the other people on
@@ -357,12 +430,12 @@ concrete buildings, the mix of businesses, and people standing around. But
 there were also significant differences. Dakar Senegal had more poverty, more
 English, and more social/open people than Mitrovica, Kosovo. It was great to
 explore this new world.</p>
-<figure><img src="https://www.ciccarello.me/assets/img/senegal-hotel-night.jpg" alt="View of a pool surrounded by palm trees at night"><figcaption>Nighttime view from our hotel room overlooking the ocean and pool</figcaption></figure>
+<figure><img src="https://www.ciccarello.me/assets/img/senegal-hotel-night.jpg" alt="View of a pool surrounded by palm trees at night" loading="lazy" decoding="async"><figcaption>Nighttime view from our hotel room overlooking the ocean and pool</figcaption></figure>
 <p>As we arrived at the hotel, we were pleasantly surprised to find our temporary
 housing was a upscale place. We were able to get an ocean view room and meal
 all provided by Brussels Airlines. After so much traveling, it was a blessing
 to be able to relax (and take a shower).</p>
-<figure><img src="https://www.ciccarello.me/assets/img/senegal-hotel-day.jpg" alt="View of the ocean and a pool surrounded by palm trees from a hotel balcony"><figcaption>Daytime view from&nbsp;hotel</figcaption></figure>
+<figure><img src="https://www.ciccarello.me/assets/img/senegal-hotel-day.jpg" alt="View of the ocean and a pool surrounded by palm trees from a hotel balcony" loading="lazy" decoding="async"><figcaption>Daytime view from&nbsp;hotel</figcaption></figure>
 <p>Things are still up in the air for our real final flight to Liberia but for
 being stick for a while, we are pretty well off. We will also be looking to
 see how God uses this delay. Update: Our flight to Monrovia has been set for
@@ -945,7 +1018,7 @@ exports[`microformats should have an h-card on the homepage 1`] = `
   "name": "Anthony Ciccarello",
   "note": "I'm a software engineer living in Southern California building cool things using JavaScript and other web technologies. I enjoy travel, disc sports, and spending time in nature.",
   "org": {
-    "name": "ICD",
+    "name": "Tradeweb (ICD)",
     "type": "card",
     "url": "https://icdportal.com/",
   },
@@ -1047,6 +1120,7 @@ exports[`microformats should have h-entries on the posts page 1`] = `
       "published": "2024-01-15T23:40:57Z",
       "summary": "We were looking for a higher protein breakfast that didn’t just taste like eggs and found this recipe from bbcgoodfood.com. We would like to try adding another scoop of protein powder to increase the protein content more but might need to adjust for consistency. Some other recipes we’ve looked at...",
       "type": "recipe",
+      "updated": "2024-03-04T07:42:39Z",
       "url": "https://www.ciccarello.me/recipes/2024/01/15/protein-oat-pancakes/",
     },
     {
