@@ -5,7 +5,7 @@ slug: 'liberia'
 tags:
   - Liberia
 image: /assets/img/liberia-mt-nimba-mining-lake.jpg
-image_alt: green hils enclosing a small lake with people walking a ways away
+image_alt: green hills enclosing a small lake with people walking a ways away
 locations: 
   - lat: 48.8863635
     long: 2.3421371

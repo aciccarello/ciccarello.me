@@ -1,7 +1,7 @@
 ---
 title: 'What I am grateful for from 2018'
 date: 2019-01-29
-tags: [personal]
+tags: [personal, National Parks]
 image: /assets/img/2018-grand-tetons.jpg
 image_alt: Man with backpack looking at three mountain peaks with green landscape in front
 image_caption: Me looking back a the mountains of Grand Teton National Park
@@ -75,8 +75,7 @@ a different part of the technology stack and a different programming language.
 I was able to focus on more general software architecture principles that
 affected multiple teams. The team I joined also used some of the practices
 championed by the [extreme programming](https://en.wikipedia.org/wiki/Extreme_programming) movement, such
-as "[test driven development](https://en.wikipedia.org/wiki/Test-
-driven_development)" and "[pair programming](https://en.wikipedia.org/wiki/Pair_programming)" as a way to
+as "[test driven development](https://en.wikipedia.org/wiki/Test-driven_development)" and "[pair programming](https://en.wikipedia.org/wiki/Pair_programming)" as a way to
 improve productivity and software quality.
 
 There were several aspects of this contract that made it a great job. First of
