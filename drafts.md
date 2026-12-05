@@ -67,3 +67,11 @@ We have more recipes saved here that I may want to write down.
 
 - Best Pizza (TODO)
 - Dominic's at the harbor (TODO)
+
+### Travel
+
+- [2007 West Coast](/travel/2007/childhood-west-coast/)
+- [2016 niagra](/travel/2016/niagara/)
+- [2018 San Diego](/travel/2018/san-diego/)
+- [2020 Washington](/travel/2020/washington/)
+- [2021 West Coast](/travel/2021/west-coast/)
