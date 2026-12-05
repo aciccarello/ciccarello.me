@@ -4,10 +4,9 @@ title: 'Childhood West Coast RVing'
 slug: 'childhood-west-coast'
 tags:
   - West Coast
-image: /assets/img/liberia-mt-nimba-mining-lake.jpg
-image_alt: green hills enclosing a small lake with people walking a ways away
-eleventyExcludeFromCollections: true
-eleventyExcludeFromCollectionsReason: draft
+image: /assets/img/2007-grand-canyon-me.jpg
+image_alt: Blurry photo of a teenage boy sitting on a rock shelf next to a ledge of the grand canyon
+image_caption: Love how many of the low-res photos from this trip were blurry
 locations:
   - lat: 41.5496974
     long: -72.652792
