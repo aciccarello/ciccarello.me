@@ -6,6 +6,8 @@ image_alt: The last rays of the sun peaking over a building with palm trees and 
 tags:
   - nature
   - sunset
+syndication:
+  - https://www.instagram.com/p/DgEta-klG0I/
 ---
 
 I'm guessing it's the recent rain, but for some reason the sunsets this week have been quite eye-catching.

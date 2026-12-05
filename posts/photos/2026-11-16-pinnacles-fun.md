@@ -59,6 +59,6 @@ From there I ended up going further north to Monterey which had more water than 
 
 ![A young deer walks by the side of the road](/assets/img/2026-pinnacles-fun-fawn.jpg){.u-photo}
 
-![Three wild turkeys roamping](/assets/img/2026-pinnacles-fun-turkeys.jpg){.u-photo}
+![Three wild turkeys roaming through dried grasses](/assets/img/2026-pinnacles-fun-turkeys.jpg){.u-photo}
 
 ![Golden sunset over rolling hills](/assets/img/2026-pinnacles-fun-sunset.jpg){.u-photo}
