@@ -21,7 +21,7 @@ export default function (eleventyConfig) {
 		return collectionApi
 			.getFilteredByGlob('posts/trips/*.md')
 			.map((trip) => {
-				const { tags, date } = trip.data;
+				const { tags = [], date } = trip.data;
 				// Defaults to only looking at that year's content
 				// But also accept start/endDate properties to refine
 				const startDate = trip.data.postsStartDate

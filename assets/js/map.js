@@ -69,12 +69,14 @@ import {
 		{ color: 'var(--color-accent)' },
 	).addTo(map);
 	// Zoom to key points. Disable with zoom: ignore
-	map.fitBounds(
-		waypoints
-			.filter(({ zoom }) => zoom !== 'ignore')
-			.map(({ location }) => location),
-		{ padding: [1, 1] },
-	);
+	const pointsToFit = waypoints
+		.filter(({ zoom }) => zoom !== 'ignore')
+		.map(({ location }) => location);
+	if (pointsToFit.length > 0) {
+		map.fitBounds(pointsToFit, { padding: [1, 1] });
+	} else {
+		console.warn('No points to fit on the map');
+	}
 	if (waypoints.length == 1) {
 		// Want to zoom out a little if only one point for context
 		map.setZoom(12);
