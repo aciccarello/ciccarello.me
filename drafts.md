@@ -19,6 +19,7 @@ In addition to post ideas, I also have lots of website ideas in my [GitHub issue
 - [Getting started birding](./bird-start)
 - [Birding in 2024](./birding-in-2024/)
 - [Birding in 2025](./birding-in-2025/)
+- [Birding in 2026](./birding-in-2026/)
 - [Tag Moderation](./tag-moderation)
 - [Twitter Import](/blog/2024/04/07/twitter-import/)
 - [City vs Country](./city-vs-country)
