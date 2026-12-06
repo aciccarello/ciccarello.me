@@ -5,7 +5,6 @@ layout: page
 
 Get sent updates on the latest posts using your method of choice!
 My content is available via RSS, Microformats, email, Bluesky, and the Fediverse.
-If you'd prefer to only subscribe to posts about foster care via RSS or email, see the [foster care](/foster/#subscribe) page.
 
 ## Subscribe with a Feed Reader
 
@@ -40,11 +39,6 @@ The easiest way to subscribe is via email. Emails are sent out no more often tha
               <li>
                 <label for="mce-group[1798]-1798-0">
                   <input type="checkbox" name="group[1798][1]" id="mce-group[1798]-1798-0" value="" checked> All Posts
-                </label>
-              </li>
-              <li>
-                <label for="mce-group[1798]-1798-1">
-                  <input type="checkbox" name="group[1798][2]" id="mce-group[1798]-1798-1" value=""> Foster Care
                 </label>
               </li>
             </ul>
