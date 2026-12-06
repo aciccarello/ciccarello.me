@@ -82,4 +82,13 @@ locations:
     zoom: ignore
 ---
 
-Explored Yellowstone from all different sides.
+Left Denver and explored Yellowstone from all different sides before I started a new job.
+This was my first time to the park and saw [lots of cool animals](https://www.inaturalist.org/observations?d1=2018-01-01&d2=2018-12-31&nelat=45.749360147957916&nelng=-106.37724277423764&subview=map&swlat=42.47720536814778&swlng=-111.94181796955014&user_id=aciccarello&verifiable=any).
+I didn't get photos of the moose outside our Idaho bed & breakfast.
+Also almost saw wolves in the Lamar Valley, but missed them by less than 30 minutes.
+
+Driving up through Teton National Park was a beautiful scene.
+Inside the park was kinda busy with traffic.
+The Grand Prismatic pool was probably my favorite sight though.
+It seems so unique.
+But other sights like Mammoth Falls and Old Faithful still were cool.
