@@ -6,6 +6,8 @@ tags:
   - architecture
 image: /assets/img/2026-10-nyc-moonrise.jpg
 image_alt: The moon rising behind the skyline of the empire state building in midtown Manhattan
+syndication:
+  - https://www.instagram.com/p/DgrYHQrG6WR/
 ---
 
 I figured that before I post my latest NYC photos, I should probably post the ones I took back in October.
@@ -14,8 +16,6 @@ I'm glad I got up early to walk along the river too, catching a little of the su
 
 This time I stayed a night in the TWA hotel at JFK which is quite a unique place.
 I'm glad they've kept such a cool architectural gem and the interior is well done too.
-
-<!-- ![The moon rising behind the skyline of the empire state building in midtown Manhattan](/assets/img/2026-10-nyc-moonrise.jpg){.u-photo} -->
 
 ![Nighttime skyline of lower Manhattan](/assets/img/2026-10-nyc-night.jpg){.u-photo}
 
