@@ -3,6 +3,8 @@ date: 2026-12-11T08:08:24.450Z
 slug: golden-lights
 tags:
   - Colorado
+  - HolidayParties2026
+  - travel
 image: /assets/img/2026-12-golden-lights-creek-header.jpg
 image_alt: A walkway and seating area next to a creek at night surrounded with Christmas lights
 ---

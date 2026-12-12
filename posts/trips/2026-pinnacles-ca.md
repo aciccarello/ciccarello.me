@@ -8,8 +8,8 @@ tags:
 image: /assets/img/2026-pinnacles-fun-reservoir-wide.jpg
 image_alt: A small rock-lined mountain pond
 locations:
-  - lat: 32.732
-    long: -117.189
+  - lat: 33.037
+    long: -117.197
     title: 'San Diego'
     date: 2026-11-11T08:00:00
     type: start
@@ -32,8 +32,8 @@ locations:
     date: 2026-11-13T18:00:00
     type: lodging
     icon: bed
-  - lat: 32.732
-    long: -117.189
+  - lat: 33.037
+    long: -117.197
     title: 'San Diego'
     date: 2026-11-14T18:00:00
     type: end

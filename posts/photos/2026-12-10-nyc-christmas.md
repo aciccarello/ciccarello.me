@@ -4,6 +4,8 @@ slug: nyc-christmas
 tags:
   - New York
   - architecture
+  - HolidayParties2026
+  - travel
 image: /assets/img/2026-12-nyc-warwick-header.jpg
 image_alt: Warm entrance to building with sign reading Warwick, flanked by two life-size nutcrackers.
 ---
