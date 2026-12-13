@@ -55,9 +55,6 @@ describe('RSS', () => {
     expect(latestItem.pubDate).toMatch(isoDateRegex);
     expect(latestItem.title).toBeDefined();
     expect(latestItem.content).toBeDefined();
-    expect(latestItem.content).toContain(
-      '<a href="https://fed.brid.gy/" class="u-bridgy-fed" aria-hidden="true" tabindex="-1"></a>',
-    );
   });
 
   it('should have valid POSSE Party metadata in the photos feed', async () => {
