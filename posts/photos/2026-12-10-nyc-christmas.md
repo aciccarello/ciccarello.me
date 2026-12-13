@@ -8,6 +8,8 @@ tags:
   - travel
 image: /assets/img/2026-12-nyc-warwick-header.jpg
 image_alt: Warm entrance to building with sign reading Warwick, flanked by two life-size nutcrackers.
+syndication:
+  - https://www.instagram.com/p/Dgwb31oFPJ3/
 ---
 
 I took the train into the city for a day.

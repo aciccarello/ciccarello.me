@@ -7,6 +7,8 @@ tags:
   - travel
 image: /assets/img/2026-12-golden-lights-creek-header.jpg
 image_alt: A walkway and seating area next to a creek at night surrounded with Christmas lights
+syndication:
+  - https://www.instagram.com/ajciccarello/p/Dgzo1NWG4LT/
 ---
 
 The lights in Golden were pretty impressive too.

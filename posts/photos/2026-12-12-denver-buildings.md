@@ -8,6 +8,8 @@ tags:
   - travel
 image: /assets/img/2026-12-denver-buildings-header.jpg
 image_alt: Looking up at buildings in front of an orange sunset sky with a craggy winter branch hanging overhead
+syndication:
+  - https://www.instagram.com/ajciccarello/p/Dg1vbqPG8fh/
 ---
 
 In addition to the NYC streets, I took some shots of the Denver skyline.
