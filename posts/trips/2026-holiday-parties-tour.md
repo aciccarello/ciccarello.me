@@ -5,6 +5,7 @@ title: 'Holiday Parties Tour'
 slug: 'holiday-parties-tour'
 tags:
   - HolidayParties2026
+  - Connecticut
   - New York
   - Colorado
 image: /assets/img/2026-12-golden-lights-welcome.jpg
