@@ -19,6 +19,8 @@ locations:
     title: 'Ocean Beach Park'
     date: 2026-12-05T14:00:00
     type: attraction
+syndication:
+  - https://www.instagram.com/p/Dg4Ujrhm8UI/
 ---
 
 While I was in Connecticut, I took a little time to drive out to Harkness Memorial State Park and nearby Ocean Beach Park outside of New London to go birding.
