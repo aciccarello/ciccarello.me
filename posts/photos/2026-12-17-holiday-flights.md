@@ -7,8 +7,8 @@ tags:
   - Colorado
   - HolidayParties2026
   - travel
-image: /assets/img/2026-12-flights-point-loma.jpg
-image_alt: Image looking down from a plane at the peninsula of Point Loma sticking into the ocean in front of San Diego Bay.
+image: /assets/img/2026-12-flights-rockies-departure.jpg
+image_alt: Long snow-topped ridges of the rocky mountains from a plane
 locations:
   - lat: 32.669133
     long: -117.2357731
@@ -55,6 +55,11 @@ locations:
     title: 'Joshua Tree National Park: Pinto Wash'
     date: 2026-12-11T13:35:00
     type: photo
+syndication:
+  - https://www.instagram.com/ajciccarello/p/DhC-xs4GyZQ/
+updates:
+  - date: 2026-12-17T18:06:23.339Z
+    description: Changed featured photo and added syndication link
 ---
 
 I got some great photos during my 3 flights this trip.
@@ -68,17 +73,17 @@ I even recognized Dillon Reservoir, a point we used to drive past on I-70 near B
 Some locations, like Emerald Lakes, Joshua Tree, and Lake Morena I looked up later, matching the photos with Google Earth imagery which was it's own adventure.
 For those viewing on Instagram, an interactive map is available on my website.
 
+![Image looking down from a plane at the peninsula of Point Loma sticking into the ocean in front of San Diego Bay.](/assets/img/2026-12-flights-point-loma.jpg)
+
 ![Aerial view of the city of San Diego with skyscrapers, the conference center, the bay, and Balboa Park visible](/assets/img/2026-12-flights-san-diego.jpg){.u-photo}
 
 ![View from a plane of the grand canyon carved out of a flat plateau](/assets/img/2026-12-flights-grand-canyon.jpg){.u-photo}
-
-![Long snow-topped ridges of the rocky mountains from a plane](/assets/img/2026-12-flights-rockies-departure.jpg){.u-photo}
 
 ![The sun visible over clouds from a plane](/assets/img/2026-12-flights-clouds.jpg){.u-photo}
 
 ![Silhouette of a plane wing in the sky in front of a yellow and red horizon after sunset](/assets/img/2026-12-flights-sunset.jpg){.u-photo}
 
-![Arial photo of a developed area with reservoirs in a flat area in front of a long mountain range](/assets/img/2026-12-flights-front-range.jpg){.u-photo}
+![Aerial photo of a developed area with reservoirs in a flat area in front of a long mountain range](/assets/img/2026-12-flights-front-range.jpg){.u-photo}
 
 ![Lots of snow on top of mountains](/assets/img/2026-12-flights-rockes-return.jpg){.u-photo}
 
