@@ -14,6 +14,8 @@ locations:
     title: 'Lady Kate River Cruise'
     date: 2026-11-28T12:00:00
     type: attraction
+syndication:
+  - https://www.instagram.com/p/Dg9oGLtm4yA/
 ---
 
 Here are the last few photos from Connecticut this past trip.

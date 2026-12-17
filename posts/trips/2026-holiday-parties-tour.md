@@ -20,7 +20,7 @@ locations:
   - lat: 32.732
     long: -117.189
     title: 'San Diego International Airport'
-    date: 2026-11-24T15:00:00
+    date: 2026-11-24T13:00:00
     type: departure
     zoom: ignore
   - lat: 41.9388735
@@ -91,8 +91,8 @@ locations:
     title: 'Tradeweb Holiday Party at Meow Wolf Denver'
     date: 2026-12-10T17:30:00
     type: event
-  - lat: 39.7476793
-    long: -105.0312655
+  - lat: 39.7457385
+    long: -104.9892338
     title: 'Denver Grand Hyatt'
     date: 2026-12-10T22:00:00
     type: lodging
@@ -100,7 +100,7 @@ locations:
   - lat: 39.8487394
     long: -104.6742602
     title: 'Denver International Airport'
-    date: 2026-12-11T12:00:00
+    date: 2026-12-11T11:50:00
     type: departure
   - lat: 32.732
     long: -117.189
