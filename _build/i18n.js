@@ -113,7 +113,7 @@ export function getLocaleUrlsMap(urlToInputPath, extensionMap, options = {}) {
  *
  * @see https://www.11ty.dev/docs/plugins/i18n/
  *
- * @param   {import("@11ty/eleventy").UserConfig}  eleventyConfig  Eleventy config object
+ * @param   {import("@11ty/eleventy/UserConfig").default}  eleventyConfig  Eleventy config object
  *
  * @return  {void}
  */

@@ -4,7 +4,7 @@ const require = createRequire(import.meta.url);
 /**
  * Custom plugin configuration for trip template helpers
  *
- * @param   {import("@11ty/eleventy").UserConfig}  eleventyConfig  Eleventy config object
+ * @param   {import("@11ty/eleventy/UserConfig").default}  eleventyConfig  Eleventy config object
  *
  * @return  {void}
  */

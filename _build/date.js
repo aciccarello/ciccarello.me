@@ -56,7 +56,7 @@ formatters['en-US'] = formatters.en;
 /**
  * Custom plugin configuration for handling dates
  *
- * @param   {import("@11ty/eleventy").UserConfig}  eleventyConfig  Eleventy config object
+ * @param   {import("@11ty/eleventy/UserConfig").default}  eleventyConfig  Eleventy config object
  *
  * @return  {void}
  */
