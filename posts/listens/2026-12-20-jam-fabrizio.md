@@ -11,10 +11,13 @@ listen-of:
   published: "2026"
 tags:
   - jam
-indiekit_excerpt: Listened to RECOVERY - EP by Fabrizio
+updates:
+  - date: 2026-12-20T22:28:19.949Z
+    description: Change link to multi-service album.link and add Tidal embed
 ---
 
-🎵 Listening to [RECOVERY - EP](https://music.apple.com/us/album/recovery-ep/6783045976?uo=4) by Fabrizio.
+🎵 Listening to [RECOVERY - EP](https://album.link/i/6783045976) by Fabrizio.
 
-I first heard Fabrizio in a social media clip. His rich voice is really nice to listen to and his songs have some haunting lyrics. He is Argentine but has a great Americana sound. Was reminded if him this week when my brother shared a link.
+I first heard Fabrizio in a social media clip. His rich voice is really nice to listen to and his songs have some haunting lyrics. He is Argentine but has a great Americana sound. Was reminded of him this week when my brother shared a link.
 
+<iframe src="https://embed.tidal.com/albums/535691766" width="500" height="600" allow="encrypted-media; fullscreen; clipboard-write https://embed.tidal.com; web-share" sandbox="allow-same-origin allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox" style="color-scheme: light dark; max-width: 100%" title="TIDAL Embed Player"></iframe>
