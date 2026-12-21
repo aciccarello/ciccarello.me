@@ -31,6 +31,14 @@ const USERNAME = 'a3chic9';
 const READS_DIR = 'posts/reads';
 
 /**
+ * Overrides for books that were imported with other IDs (indiebookclub.biz)
+ * Prevents duplicate entries from being created when a book has multiple identifiers.
+ */
+const MAPPED_IDS = new Map([
+	['olid:OL17202980W', 'isbn:9780062114082'],
+]);
+
+/**
  * Map each OpenLibrary reading-log shelf to a site progress value.
  * Progress options: ['want', 'started', 'finished', 'stopped'].
  * OpenLibrary has no shelf for 'stopped', so it is never imported.
@@ -174,14 +182,16 @@ async function fetchShelf(shelf) {
 function normalizeEntry(entry) {
 	const work = entry?.work ?? {};
 	const workId = work.key?.split('/works/')[1];
-	if (!workId) return null;
+	const olid = `olid:${workId}`;
+	const uid = MAPPED_IDS.has(olid) ? MAPPED_IDS.get(olid) : olid;
+	if (!uid) return null;
 
 	const { date, fileDate } = parseLoggedDate(entry.logged_date);
 
 	return {
 		name: work.title ?? 'Untitled',
 		authors: Array.isArray(work.author_names) ? work.author_names : [],
-		uid: `olid:${workId}`,
+		uid,
 		url: `https://openlibrary.org/works/${workId}`,
 		photo: work.cover_id
 			? `https://covers.openlibrary.org/b/id/${work.cover_id}-M.jpg`
@@ -269,7 +279,7 @@ export function buildPostContent(book, progress, verb, rating) {
 	const slug = `${progress}-${generateTitleSlug(book.name)}`;
 	const title = [
 		verb,
-		book.name,
+		`'${book.name}'`,
 		authorText && `by ${authorText}`,
 		rating != null && `- ${stars(rating)}`,
 	]

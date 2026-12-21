@@ -1,6 +1,6 @@
 ---
 date: 2026-12-06T07:01:46.000Z
-title: 'Started Reading One Day, Everyone Will Have Always Been Against This by Omar El Akkad'
+title: 'Started Reading ''One Day, Everyone Will Have Always Been Against This'' by Omar El Akkad'
 slug: started-one-day-everyone-will-have-always-been
 excludeFromMainFeed: true
 read-of:

@@ -25,8 +25,15 @@ title: "Reads"
 	{%- endif -%}
 	{%- if collections.reads.finished.size > 0 -%}
 	<h2>Books I've Read</h2>
+	{%- assign currentYear = '' -%}
+	{%- for book in collections.reads.finished -%}
+		{%- assign year = book.lastUpdated | date: "%Y" -%}
+		{%- if year != currentYear -%}
+			{%- if forloop.first == false %}</ol>{% endif -%}
+	<h3>{{ year }}</h3>
 	<ol class="book-list">
-		{%- for book in collections.reads.finished -%}
+			{%- assign currentYear = year -%}
+		{%- endif -%}
 			<li>
 				<a class="book-card" href="/reads/{{ book.slug }}/">
 					<img class="book-card__cover" src="{{ book['read-of'].photo | default: '/assets/icons/book-96.svg' }}" alt="Cover of {{ book['read-of'].name | escape }}" loading="lazy" onerror="this.src='/assets/icons/book-96.svg'">
