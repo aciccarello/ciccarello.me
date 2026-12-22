@@ -47,7 +47,7 @@
     "@11ty/eleventy-plugin-rss": "^3.1.0",
     "@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
     "@11tyrocks/eleventy-plugin-lightningcss": "^1.6.0",
-    "@aciccarello/netlify-plugin-webmentions": "^3.0.0-beta.4",
+    "@aciccarello/netlify-plugin-webmentions": "^3.0.0",
     "@paulrobertlloyd/mf2tojf2": "^4.0.2",
     "dotenv": "^18.0.10",
     "html-minifier-terser": "^7.2.0",
