@@ -7,7 +7,7 @@ listen-of:
   photo: https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/5d/56/8b5d561e-1abe-1ae4-038c-1b9561bf9b56/808391387430.jpg/100x100bb.jpg
   author: Fabrizio
   uid: itunes:collection:6783045976
-  url: https://music.apple.com/us/album/recovery-ep/6783045976?uo=4
+  url: https://album.link/i/6783045976
   published: "2026"
 tags:
   - jam
