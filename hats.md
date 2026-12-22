@@ -49,6 +49,13 @@ Leaning into the goofy mascot is fun and the new stadium is small enough that th
 
 ![Blue baseball cap with a spunky goat logo on a man in the outfield stands of a small baseball stadium.](/assets/img/hat-yard-goats.jpg)
 
+### San Diego Seals
+
+I bought this hat at the Seals indoor lacrosse team's home opener at Frontwave arena.
+I really like the color scheme which ironically is not the purple and gold the team wears.
+
+![A vintage-style cream and navy Seals Lacrosse trucker hat worn at a San Diego Seals indoor lacrosse game, with the turf field and arena seating blurred in the background.](/assets/img/hat-seals.jpg)
+
 ### easily distracted by birds
 
 This was a gift from my sister and very accurate.
@@ -79,6 +86,21 @@ My friend's cat Nina is not impressed.
 
 ![Man smiling in a old school tweed newsboy cap on a couch with a cat resting behind him with one eye closed looking unamused.](/assets/img/hat-newsboy.jpg)
 
+### Sitepen Logo
+
+This hat was from [my previous employer](https://www.sitepen.com/) and has served me well over the years.
+It has become my go-to hat for pick-up ultimate which has made it very...salty.
+
+![Man near a green field and frisbee showing a blue hat with an angular S logo on it](/assets/img/hat-sitepen-cap.jpg)
+
+### Sitepen Unplugged
+
+This is another hat from [Sitepen](https://www.sitepen.com/).
+It was a gift in the lead up to one of our "Unplugged" off-site events.
+I'm wearing it at Lake Como in this photo (on a later personal trip).
+
+![Man wearing a brown beanie with the text 'Unplugged' at a table in a european town](/assets/img/hat-sitepen-unplugged-beanie.jpg)
+
 ### Hecho en Mexico
 
 One of my older hats, this is from my honeymoon in Cancun in 2014.
@@ -86,6 +108,13 @@ One of my older hats, this is from my honeymoon in Cancun in 2014.
 ![Man in a black baseball cap that reads 'Hecho en Mexico' and 'Cancun' with an Aztec eagle emblem standing in a room with black walls and green plants.](/assets/img/hat-hecho-en-mexico.jpg)
 
 ## Retired Hats
+
+### Steamboat Willie
+
+This hat was lost some time around 2022.
+I think I had bought it at Disneyland around 2019.
+
+![Man in a 'birds aren't real' shirt standing in front of the ocean with a brown hat depicting an early image of mickey holding a ship's wheel](/assets/img/hat-mickey-steamboat.jpg)
 
 ### Old Fedora
 
