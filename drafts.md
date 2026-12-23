@@ -25,7 +25,10 @@ In addition to post ideas, I also have lots of website ideas in my [GitHub issue
 - [City vs Country](./city-vs-country)
 - [Web Framework Wishlist](./web-framework-wishlist)
 - [Planning Commission Meeting](./planning-commission)
-- [Web Monetization](./web-monetization/)
+- Difficult problems (review of attempts to solve)
+  - [Web Monetization](./web-monetization/)
+  - Vouch
+  - Privacy vs openness of the web
 - [Octothorpe](./octothorpe/)
 - [Omnibear IndieWeb Hackathon Roundup](./omnibear-roundup/)
 - Italy 2022
