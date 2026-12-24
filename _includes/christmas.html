@@ -1,11 +1,11 @@
+{% if isChristmasTime %}
 <style>
-#snow-container {
+#snowfall {
 	display: none;
 	position: fixed;
-	height: 100vh;
-	width: 100vw;
-	z-index: 45;
+	inset: 0;
 	pointer-events: none;
+	z-index: 100;
 }
 #snow-toggle {
 	margin: 2rem auto 1.5rem;
@@ -27,7 +27,7 @@
 	}
 }
 
-.christmas-enabled #snow-container {
+.christmas-enabled #snowfall {
 	display: block;
 }
 .christmas-enabled footer {
@@ -37,65 +37,94 @@
 	color: black;
 }
 </style>
-<div id="snow-container"></div>
-<button id="snow-toggle" onclick="toggleChristmasTheme()">Toggle Theme</button>
+<div id="snowfall"></div>
 
-<script
-  type="text/javascript"
-  src="https://cdn.jsdelivr.net/npm/@erikwatson/snowfall@3/dist/snowfall.min.js"
-  defer
-  onload="onChristmasLoad();"
-></script>
-<script>
-const christmasThemeKey = 'ciccarello-christmas-theme-enabled';
-let christmasThemeEnabled = localStorage.getItem(christmasThemeKey) !== "false";
-setChristmasClass();
+<script type="module">
+(function christmasIIFE() {
+	const christmasThemeKey = 'ciccarello-christmas-theme-enabled';
+	/** Allow user preference override */
+	let christmasThemeEnabled = localStorage.getItem(christmasThemeKey) !== "false";
+	let snowfall;
+	let DEFAULT_IMAGE;
 
-function onChristmasLoad() {
-	const main = document.querySelector("main");
-	const button = document.getElementById("snow-toggle");
+	(async function loadChristmas() {
+		const main = document.querySelector("main");
+		const button = document.createElement("button");
+		button.id = "snow-toggle";
+		button.textContent = "Toggle Theme";
+		button.addEventListener("click", toggleChristmasTheme);
 
-	if (main && button) {
-		main.append(button);
-	}
-
-	if (christmasThemeEnabled && ("snowfall" in window) && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-		// You can change the defaults by passing in a config object here
-		// Use the Visual Config Editor to create one
-		snowfall.start({
-			bg: '#00000000',
-			primary: "#ffffffd0",
-			secondary: "#ffffff70",
-			density: 45,
-				wave: {
-				frequency: 0.012,
-				amplitude: 0.5
-			},
-			gravity: {
-				angle: 90,
-				strength: 0.3
-			},
-		});
-	}
-}
-
-function setChristmasClass() {
-	if (christmasThemeEnabled) {
-		document.body.classList.add("christmas-enabled");
-		if ("snowfall" in window) {
-			snowfall.setPaused(false)
+		if (main && button) {
+			main.append(button);
 		}
-	} else {
-		document.body.classList.remove("christmas-enabled");
-		if ("snowfall" in window) {
-			snowfall.setPaused(true)
+
+		// Set the initial Christmas class based on user preference so we don't wait for the snow to load
+		setChristmasClass();
+
+		const { default: snowfallImport, DEFAULT_IMAGE: imageImport } = await import("https://cdn.jsdelivr.net/npm/@erikwatson/snowfall@4.5.6/+esm");
+		snowfall = snowfallImport;
+		DEFAULT_IMAGE = imageImport;
+
+		// Now call snowfall.start
+		setChristmasClass();
+	})();
+
+	function setChristmasClass() {
+		if (christmasThemeEnabled) {
+			document.body.classList.add("christmas-enabled");
+			if (snowfall && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+				// See https://erikwatson.github.io/snowfall-editor/ for configs
+				snowfall.start({
+					"layers": [
+						{
+							"colour": "#e1f2f6",
+							"opacity": {
+								"min": 0.17,
+								"max": 0.7
+							},
+							"density": 150,
+							"mass": {
+								"max": 2
+							}
+						},
+						{
+							"density": 50,
+							"scroll": true,
+							"image": DEFAULT_IMAGE,
+							"opacity": {
+								"min": 0.64
+							},
+							"rotate": true,
+							"size": {
+								"min": 10,
+								"max": 10
+							},
+							"wind": {
+								"gusts": {
+								"changeChance": 0.07
+								}
+							},
+							"mode": "image"
+						},
+						{
+							"density": 150
+						}
+					]
+				});
+			}
+		} else {
+			document.body.classList.remove("christmas-enabled");
+			if (snowfall) {
+				snowfall.stop()
+			}
 		}
 	}
-}
 
-function toggleChristmasTheme() {
-	christmasThemeEnabled = !christmasThemeEnabled;
-	localStorage.setItem(christmasThemeKey, christmasThemeEnabled);
-	setChristmasClass();
-}
+	function toggleChristmasTheme() {
+		christmasThemeEnabled = !christmasThemeEnabled;
+		localStorage.setItem(christmasThemeKey, christmasThemeEnabled);
+		setChristmasClass();
+	}
+})();
 </script>
+{% endif %}

@@ -62,6 +62,16 @@ formatters['en-US'] = formatters.en;
  */
 export default function (eleventyConfig) {
 	eleventyConfig.addGlobalData('buildTime', () => new Date());
+	eleventyConfig.addGlobalData('isChristmasTime', () => {
+		const now = new Date();
+		const month = now.getMonth();
+		const date = now.getDate();
+		return (
+			(month === 10 && date >= 20) ||
+			month === 11 ||
+			(month === 0 && date <= 15)
+		);
+	});
 	eleventyConfig.addFilter('yearsSince', yearsSince);
 	eleventyConfig.addFilter('formatHumanDate', function (dateInput, accuracy) {
 		const locale = this.page.lang || 'en-US';
