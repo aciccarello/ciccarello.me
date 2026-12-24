@@ -7,6 +7,7 @@ tags:
   - Colorado
   - HolidayParties2026
   - travel
+  - aerial
 image: /assets/img/2026-12-flights-rockies-departure.jpg
 image_alt: Long snow-topped ridges of the rocky mountains from a plane
 locations:

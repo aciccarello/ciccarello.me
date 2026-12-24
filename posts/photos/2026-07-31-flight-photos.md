@@ -7,6 +7,7 @@ tags:
   - nature
   - landscape
   - travel
+  - aerial
 syndication:
   - https://www.instagram.com/p/DdHHogZmxKS/
 updates:

@@ -4,6 +4,7 @@ slug: nyc-aerial
 tags:
   - travel
   - New York
+  - aerial
 image: /assets/img/2025-nyc-aerial.jpg
 image_alt: View from an airplane with all of Manhattan visible through scattered clouds. Central Park and the sky scrapers of midtown stand out.
 ---

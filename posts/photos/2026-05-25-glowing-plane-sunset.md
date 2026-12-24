@@ -5,6 +5,7 @@ tags:
   - nature
   - sunset
   - travel
+  - aerial
 image: /assets/img/2026-05-plane-sunset-glow.jpg
 image_alt: View from a plane window of orange clouds above a dark earth and under a gray sky
 eleventyExcludeFromCollections: false
