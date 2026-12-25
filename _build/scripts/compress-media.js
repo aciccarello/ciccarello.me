@@ -21,7 +21,11 @@ async function main() {
 	if (!prefixForNames) {
 		prefixForNames = `${(new Date().getMonth() + 1).toString().padStart(2, '0')}-`;
 	}
-	if (!prefixForNames.match(/^\d{4}-/)) {
+	if (
+		!prefixForNames.match(/^\d{4}-/) &&
+		!prefixForNames.startsWith('recipe') &&
+		!prefixForNames.startsWith('hat')
+	) {
 		prefixForNames = `${new Date().getFullYear()}-${prefixForNames}`;
 	}
 	if (!prefixForNames.endsWith('-')) {
