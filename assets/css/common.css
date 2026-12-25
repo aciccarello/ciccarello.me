@@ -1156,7 +1156,7 @@ blockquote {
 	grid-area: right;
 }
 
-.post-suggestions__next > h3 {
+.post-suggestions__next > a > h3 {
 	text-align: right;
 }
 

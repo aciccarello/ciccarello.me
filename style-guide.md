@@ -229,9 +229,11 @@ E.g. _something like this_{.no-wrap} which will be kept together but other text 
 
 ### Links
 
-[Links in paragraph](.) are styled to increase readability and make it clear they are links. This includes different colored text and underlining, though bold text has been considered. Links should ideally contain [multiple word](.) for increased readability.
+[Links in paragraph](#links) are styled to increase readability and make it clear they are links. This includes different colored text and underlining, though bold text has been considered. Links should ideally contain [multiple word](#links) for increased readability.
 
 In navigation sections, links aren't blue, but their linkyness should probably be emphasized with underlining, at least on hover.
+
+If you want to remove the standard link styles on a link ([such as this](#links){.disable-link-styles}), use the `disable-link-styles` class name.
 
 ## Buttons
 
