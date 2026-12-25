@@ -1,6 +1,7 @@
 ---
 date: 2026-11-24
 postsStartDate: 2026-12-09
+postsEndDate: 2026-12-20
 title: 'Holiday Parties Tour'
 slug: 'holiday-parties-tour'
 tags:
