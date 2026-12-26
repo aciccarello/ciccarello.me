@@ -1,7 +1,7 @@
 ---
 date: 2026-11-11
 postsStartDate: 2026-11-11
-postsEndDate: 2026-11-30
+postsEndDate: 2026-12-01
 title: 'Pinnacles and the Central California Coast'
 slug: 'pinnacles-ca'
 tags:
